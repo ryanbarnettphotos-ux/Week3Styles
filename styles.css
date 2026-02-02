@@ -1,0 +1,52 @@
+/* ===== GLOBAL PAGE STYLE ===== */
+body {
+    background-color: #eef2f5;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== PAGE CONTAINER (centers everything) ===== */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== TITLE ===== */
+#page-title {
+    text-align: center;
+    color: #1f2933;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* ===== SECTION HEADINGS ===== */
+h2 {
+    color: #2563eb;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 5px;
+}
+
+/* ===== LIST STYLING ===== */
+ul, ol {
+    background: #f8fafc;
+    padding: 12px 30px;
+    border-radius: 8px;
+}
+
+/* ===== LIST ITEMS ===== */
+li {
+    margin: 5px 0;
+}
+
+/* ===== PARAGRAPH ===== */
+p {
+    line-height: 1.6;
+}
